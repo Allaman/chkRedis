@@ -11,10 +11,10 @@ type CLI struct {
 	Addr        string             `default:"localhost:6379" short:"a" help:"Address to connect to in the form host:port"`
 	Username    string             `default:"" short:"u" help:"Redis ACL username"`
 	Password    string             `default:"" short:"p" help:"Redis password"`
-	DialTimeout time.Duration      `default:"5s" help:"Set DialTimout"`
+	DialTimeout time.Duration      `default:"5s" help:"Set DialTimeout"`
 	ReadTimeout time.Duration      `default:"3s" help:"Set ReadTimeout"`
 	TLS         bool               `help:"Connect to a TLS enabled Redis"`
-	SkipVerify  bool               `short:"x" help:"Insecure! Accepty every certificate"`
+	SkipVerify  bool               `short:"x" help:"Insecure! Accept every certificate"`
 }
 
 type versionCmd struct {
