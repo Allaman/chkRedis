@@ -17,9 +17,7 @@ type CLI struct {
 	SkipVerify  bool               `short:"x" help:"Insecure! Accept every certificate"`
 }
 
-type versionCmd struct {
-	Version string
-}
+type versionCmd struct{}
 
 func (c *versionCmd) Run() error {
 	slog.Info(Version)
