@@ -1,3 +1,8 @@
+## What's Changed in 1.1.5
+* docs: Update CHANGELOG by @Allaman
+
+**Full Changelog**: https://github.com/Allaman/chkRedis/compare/1.1.4...1.1.5
+
 ## What's Changed in 1.1.4
 * chore(tests): Stop container per-test by @Allaman
 * fix: Remove dead Version string by @Allaman
